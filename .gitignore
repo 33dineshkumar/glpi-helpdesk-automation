@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GLPI sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Generated reports
+reports/
+*.xlsx
+*.csv
+
+# Automation logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE configuration
+.vscode/
+.idea/
