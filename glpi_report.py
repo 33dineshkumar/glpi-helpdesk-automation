@@ -76,6 +76,7 @@ def generate_report():
         df.to_excel(report_path, index=False)
 
         print(f"Report generated: {report_path}")
+        return report_path
 
     except requests.exceptions.RequestException as error:
         print(f"Report generation failed: {error}")
