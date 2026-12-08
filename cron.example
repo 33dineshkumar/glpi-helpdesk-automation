@@ -1,0 +1,5 @@
+# GLPI Helpdesk Automation
+# Example weekly report schedule
+# Runs every Monday at 9:00 AM (server local time)
+
+0 9 * * 1 cd /opt/glpi-helpdesk-automation && /opt/glpi-helpdesk-automation/venv/bin/python main.py >> automation.log 2>&1
